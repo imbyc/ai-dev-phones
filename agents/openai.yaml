@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI 专用开发手机"
+  short_description: "首次接入并控制安卓和 iPhone，按需亮灭屏、截图与触控，附实测脚本和排障步骤"
+  default_prompt: "使用 $ai-dev-phones 检查已连接的开发手机，按需唤醒、控制并在完成后灭屏。"

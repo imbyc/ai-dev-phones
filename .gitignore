@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+devices.local.json
+.local/
+artifacts/
+logs/
+*.kdbx
+*.keyx
+*.pem
+*.p12
+*.mobileprovision
+.env
+.env.*

@@ -1,0 +1,11 @@
+{
+  "android_lab": {
+    "platform": "android",
+    "serial": "YOUR_ANDROID_SERIAL"
+  },
+  "ios_lab": {
+    "platform": "ios",
+    "udid": "YOUR_IPHONE_UDID",
+    "pmd": "~/.local/share/ai-dev-phones/venv/bin/pymobiledevice3"
+  }
+}
