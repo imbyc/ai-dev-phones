@@ -22,21 +22,26 @@ An agent skill and USB control scripts for dedicated Android and iPhone test dev
 
 已实测的设备是 **一加 8T / Android 14** 和 **iPhone 13 / iOS 27.0.1**，主机为 macOS。完整的工具版本、已测与未测项目见[兼容矩阵](references/compatibility.md)。这不是对所有 Android / iOS 版本的支持承诺。
 
-## 安装为技能
+## 用提示词安装
+
+复制下面这段话，发送给 Codex 或你使用的 AI 助手，由它完成技能安装。AI 助手需要能够访问 GitHub 并执行本机命令。
+
+```text
+请帮我安装 GitHub 上的 ai-dev-phones 技能：
+https://github.com/imbyc/ai-dev-phones
+
+请先阅读仓库中的 SKILL.md，按当前 AI 工具支持的方式安装技能，并检查脚本和参考文件是否齐全。
+如果已经安装，请先检查差异，保留我的设备配置和私人记录，再完成更新。
+安装完成后，告诉我如何调用这个技能，以及接入 Android 或 iPhone 前还需要准备哪些工具和手机设置。
+```
 
 仓库根目录就是一个技能目录，遵循 [Agent Skills](https://agentskills.io/specification) 的 SKILL.md + scripts + references 结构。
 
-以 Codex 为例，在目标目录尚不存在时：
+安装完成后，可以继续对 AI 说：
 
-```bash
-git clone https://github.com/imbyc/ai-dev-phones.git "$HOME/.codex/skills/ai-dev-phones"
+```text
+使用 $ai-dev-phones，检查我通过 USB 连接的安卓开发手机，按需唤醒、打开显示设置并截图，完成后灭屏。
 ```
-
-如果已有同名技能，先保留自己的配置并检查差异，不要直接覆盖。其他支持该格式的 Agent 按其技能安装方式放置本目录；本项目的控制脚本需要电脑端命令执行能力。
-
-向 AI 提出任务，例如：
-
-> 使用 $ai-dev-phones，检查我通过 USB 连接的安卓开发手机，按需唤醒、打开显示设置并截图，完成后灭屏。
 
 技能会指导 AI 选择目标和工具，并处理首次授权、设置、验证与收尾。它不会独立常驻运行。
 
